@@ -1,0 +1,4 @@
+interface:
+  display_name: "DREAM Lab 연구 리포트"
+  short_description: "선행 연구의 근거를 검증하고 문제 정의부터 모의 심사까지 준비합니다"
+  default_prompt: "$lab-research-report 스킬로 내 연구 주제의 선행 연구를 조사하고 문제 정의 리포트를 작성해줘."

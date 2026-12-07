@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[리포트 제목]</title>
+<style>
+@page {
+  size: A4 landscape;
+  margin: 13mm 13mm 14mm;
+  @bottom-center {
+    content: counter(page) " / " counter(pages);
+    font: 7.5pt "Noto Sans KR", "Malgun Gothic", sans-serif;
+    color: #737c89;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; color: #1d2330; background: white; font: 9pt/1.5 "Noto Sans CJK KR","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif; overflow-wrap: anywhere; }
+main { margin: 0; }
+h1,h2,h3,strong,th { font-weight: 700; }
+h1,h2,h3 { color: #14213d; break-after: avoid; }
+h1 { margin: 0 0 2pt; font-size: 17pt; line-height: 1.3; letter-spacing: -.3pt; }
+h2 { margin: 11pt 0 4pt; padding-bottom: 2.5pt; font-size: 11.5pt; line-height: 1.35; border-bottom: 1pt solid #263653; }
+h3 { font-size: 9.6pt; color: #2b3a67; margin: 7pt 0 3pt; }
+section > h2:first-child { margin-top: 0; }
+p { margin: 2pt 0 5pt; }
+ol,ul { margin: 3pt 0 4pt; padding-left: 16pt; }
+li { margin: 1pt 0; }
+.meta,.small { color: #5b6472; }
+.meta { margin: 1pt 0; }
+.small { font-size: 7.6pt; }
+a { color: #1d4f91; text-decoration: underline; text-underline-offset: 1.5px; }
+.paper { font-weight: 700; }
+.callout { border-left: 2.6pt solid #253759; background: #f5f7fa; padding: 6pt 11pt; margin: 3pt 0 6pt; }
+.callout > :last-child { margin-bottom: 0; }
+.lead { color: #14213d; font-size: 10.7pt; font-weight: 700; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 8.4pt; line-height: 1.42; margin: 3pt 0 6pt; }
+th,td { text-align: left; vertical-align: top; padding: 4pt 5pt; border-bottom: .55pt solid #d7dfe9; }
+thead { display: table-header-group; break-after: avoid; }
+th { font-size: 7.9pt; background: #eef1f6; color: #394252; }
+tr { break-inside: avoid; }
+.studies td:last-child { background: #fcfaf7; }
+.tag,.badge { display: inline-block; padding: .15pt 3.5pt; border-radius: 2pt; font-size: 7pt; font-weight: 700; line-height: 1.4; vertical-align: baseline; white-space: nowrap; }
+.tech-a { color: #1d4f91; background: #dbe9fb; }
+.tech-b { color: #7b400d; background: #fde8d7; }
+.tech-c { color: #1f6544; background: #d9f0e3; }
+.tech-d { color: #563689; background: #e7e0f5; }
+.tech-e { color: #4a5260; background: #eceef1; }
+.badge { background: white; border: .6pt solid; margin: 0 2pt 0 0; }
+.author,.high { color: #993d2e; }
+.followup,.medium { color: #865700; }
+.analysis,.low { color: #506074; }
+.legend { font-size: 8.2pt; }
+@media print { .new-page { break-before: page; } }
+@media screen {
+  body { background: #edf0f4; }
+  main { background: white; max-width: 297mm; padding: 13mm; margin: 16px auto; }
+  section + section { margin-top: 22pt; }
+}
+</style>
+</head>
+<body><main>
+<section>
+<header><h1 id="title">[연구 문제와 적용 조건을 드러내는 제목]</h1>
+<p class="meta" id="stage">[현재 단계 · 조사 범위]</p>
+<p class="meta" id="date">[조사 기준일 · 목표 학회와 마감이 정해진 경우 함께 표기]</p></header>
+<h2>문제 인식</h2>
+<div class="callout"><p class="lead" id="problem">[어떤 상황에서 어떤 실패가 발생하며 왜 중요한가]</p>
+<p id="decision">[이번에 판단할 사항과 현재 증거의 범위]</p>
+<strong>Research Questions</strong>
+<ol id="questions"><li>[RQ1. 직접 검증할 질문]</li></ol></div>
+<h3>핵심 가설</h3>
+<table>
+  <colgroup><col style="width:25%"><col style="width:10%"><col style="width:31%"><col style="width:34%"></colgroup>
+  <thead><tr><th scope="col">가설</th><th scope="col">관련 질문</th><th scope="col">근거</th><th scope="col">검증 방법과 위험</th></tr></thead>
+  <tbody id="hypotheses"><tr><td>[H1. 조건과 예측]</td><td>[RQ1]</td><td>[어떤 관찰에서 나온 가설인지, 출처]</td><td>[실험·대안 설명·기각 조건]</td></tr></tbody>
+</table>
+</section>
+<section class="new-page" id="feasibility">
+<h2>이 연구에 투자할 때의 위험</h2>
+<table>
+  <colgroup><col style="width:18%"><col style="width:8%"><col style="width:40%"><col style="width:34%"></colgroup>
+  <thead><tr><th scope="col">위험</th><th scope="col">수준</th><th scope="col">내용과 근거</th><th scope="col">대응</th></tr></thead>
+  <tbody id="risks"><tr><td>[선점·자원·평가 등 해당 위험]</td><td><span class="badge medium">[수준]</span></td><td>[판단의 이유]</td><td>[비용이 작은 판별 방법]</td></tr></tbody>
+</table>
+<h2>우리 연구실에서 이 연구를 할 때의 장점</h2>
+<table>
+  <colgroup><col style="width:23%"><col style="width:46%"><col style="width:31%"></colgroup>
+  <thead><tr><th scope="col">장점 또는 후보 자원</th><th scope="col">내용</th><th scope="col">확인할 점</th></tr></thead>
+  <tbody id="strengths"><tr><td>[확인된 자원 또는 후보]</td><td>[사실의 출처·연구와의 관계]</td><td>[미확인 조건]</td></tr></tbody>
+</table>
+</section>
+<section class="new-page" id="evidence-section">
+<h2>문제와 한계의 근거</h2>
+<table>
+  <colgroup><col style="width:17%"><col style="width:31%"><col style="width:52%"></colgroup>
+  <thead><tr><th scope="col">구분</th><th scope="col">출처와 위치</th><th scope="col">보고 내용</th></tr></thead>
+  <tbody id="evidence"><tr><td>[관찰된 실패 등]</td><td>[논문명·판본·표 또는 쪽]</td><td>[무엇을 어떻게 측정했나]</td></tr></tbody>
+</table>
+<h2>내용 요약</h2>
+<ol id="answers"><li>[RQ별 현재 답·근거·유보 조건]</li></ol>
+</section>
+<section class="new-page" id="survey">
+<h2>읽는 법</h2>
+<p id="axis">[분류 기준과 색 태그가 나타내는 기술 계열]</p>
+<p class="legend" id="tech-legend"><b>기반 기술</b>　<span class="tag tech-a">[기술명]</span> [태그 설명]</p>
+<p class="legend"><b>한계의 출처</b>　<span class="badge author">저자</span> 원 논문이 밝힘　<span class="badge followup">후속</span> 후속 논문이 지적함　<span class="badge analysis">분석</span> 작성자가 조건에서 추론함　<b>†</b> 제목·인용 수준 확인</p>
+<h2>한눈에 보기</h2>
+<table>
+  <colgroup><col style="width:17%"><col style="width:22%"><col style="width:20%"><col style="width:24%"><col style="width:17%"></colgroup>
+  <thead><tr><th scope="col">분류</th><th scope="col">풀려는 문제</th><th scope="col">방법의 역할</th><th scope="col">공통 한계</th><th scope="col">대표 연구</th></tr></thead>
+  <tbody id="overview"><tr><td>[역할]</td><td>[문제]</td><td>[어디에 어떻게 작용하는가]</td><td>[공통된 제약]</td><td>[대표 연구]</td></tr></tbody>
+</table>
+<!-- 역할이 추가되면 제목·요약 상자·상세 표를 한 묶음으로 복제한다. -->
+<h2 id="group-title">[1. 역할별 분류명]</h2>
+<div class="callout"><p id="group-problem"><b>풀려는 문제</b>　[이 분류의 문제]</p><p id="group-limit"><b>공통 한계</b>　[공통 제약의 근거 또는 확인 범위]</p></div>
+<table class="studies">
+  <colgroup><col style="width:16%"><col style="width:20%"><col style="width:22%"><col style="width:20%"><col style="width:22%"></colgroup>
+  <thead><tr><th scope="col">연구</th><th scope="col">풀려는 문제</th><th scope="col">핵심 아이디어</th><th scope="col">보고된 결과와 조건</th><th scope="col">한계</th></tr></thead>
+  <tbody id="studies"><tr><td><b class="paper">[논문 이름과 검증된 링크]</b> <span class="tag tech-a">[기술명]</span><br><span class="small">[저자·판본·연도]</span></td><td>[문제]</td><td>[기여와 작동 원리]</td><td>[결과·지표·조건·위치]</td><td><span class="badge analysis">분석</span> [출처 유형과 한계]</td></tr></tbody>
+</table>
+</section>
+<section class="new-page" id="synthesis">
+<h2 id="compare-title">대안별 강점과 약점</h2>
+<table>
+  <colgroup><col style="width:19%"><col style="width:27%"><col style="width:27%"><col style="width:27%"></colgroup>
+  <thead><tr><th scope="col">대안</th><th scope="col">강점</th><th scope="col">약점</th><th scope="col">근거와 비교 조건</th></tr></thead>
+  <tbody id="comparison"><tr><td>[비교할 접근]</td><td>[유리한 조건]</td><td>[약점·비용]</td><td>[직접 비교/간접 종합과 원문 위치]</td></tr></tbody>
+</table>
+<div class="callout" id="judgment"><b>판단(의견)</b>　[근거가 지지하는 범위와 결정을 바꿀 조건]</div>
+<h2>분류를 가로지르는 남은 문제</h2>
+<table>
+  <colgroup><col style="width:25%"><col style="width:37%"><col style="width:38%"></colgroup>
+  <thead><tr><th scope="col">남은 문제</th><th scope="col">현재 상황</th><th scope="col">관련 시도와 다음 검증</th></tr></thead>
+  <tbody id="gaps"><tr><td>[쟁점]</td><td>[확인된 범위와 미확인 범위]</td><td>[baseline·소규모 실험·반박 조건]</td></tr></tbody>
+</table>
+<h3>Baseline 재현 상태</h3><p id="baseline">[선정 근거·원 조건·판별 지표·자체 재현 결과 또는 미수행]</p>
+<h3>조사 범위와 참고문헌</h3><p id="scope">[검색일·DB·실제 검색식·포함 및 제외 기준·제약]</p>
+<ol id="refs" class="small"><li>[저자·연도·제목·출처·확인한 링크와 판본]</li></ol>
+</section>
+</main></body></html>
