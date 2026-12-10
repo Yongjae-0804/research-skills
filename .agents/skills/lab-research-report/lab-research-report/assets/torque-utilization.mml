@@ -1,0 +1,18 @@
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block"
+      aria-label="최대 관절 토크 사용률. 모든 관절과 시각에서 실제 토크 절댓값을 해당 관절의 허용 토크로 나눈 값의 최댓값">
+  <mi>U</mi>
+  <mo>=</mo>
+  <munder>
+    <mo movablelimits="false">max</mo>
+    <mrow><mi>j</mi><mo>,</mo><mi>t</mi></mrow>
+  </munder>
+  <mfrac>
+    <mrow>
+      <mo stretchy="false">|</mo>
+      <msub><mi>τ</mi><mi>j</mi></msub>
+      <mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo>
+      <mo stretchy="false">|</mo>
+    </mrow>
+    <msubsup><mi>τ</mi><mi>j</mi><mi mathvariant="normal">lim</mi></msubsup>
+  </mfrac>
+</math>

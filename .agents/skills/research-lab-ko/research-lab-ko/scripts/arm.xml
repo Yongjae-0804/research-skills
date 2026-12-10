@@ -1,0 +1,12 @@
+<mujoco model="single_joint_arm">
+  <option timestep="0.002" integrator="RK4"/>
+  <worldbody>
+    <body name="link">
+      <joint name="shoulder" type="hinge" axis="0 0 1" damping="0.015"/>
+      <geom type="capsule" fromto="0 0 0 0.4 0 0" size="0.025" mass="1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor joint="shoulder"/>
+  </actuator>
+</mujoco>
